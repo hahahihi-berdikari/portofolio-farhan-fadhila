@@ -4,13 +4,15 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc -b && vite build",
+    "dev": "astro dev",
+    "build": "astro build",
     "lint": "eslint .",
-    "preview": "vite preview",
+    "preview": "astro preview",
     "knip": "knip"
   },
   "dependencies": {
+    "@astrojs/react": "^7.1.9",
+    "astro": "^7.4.14",
     "react": "^19.2.8",
     "react-dom": "^19.2.8"
   },

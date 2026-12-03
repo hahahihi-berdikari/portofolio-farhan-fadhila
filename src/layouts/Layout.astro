@@ -1,0 +1,84 @@
+---
+import '../index.css';
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Farhan Fadhila — Full-Stack Web Developer based in Pekanbaru. I design and build fast, thoughtful web interfaces with React, TypeScript and Tailwind CSS."
+    />
+    <meta name="author" content="Farhan Fadhila" />
+    <meta
+      name="keywords"
+      content="Farhan Fadhila, Full-Stack Web Developer, React, TypeScript, Tailwind CSS, Design Systems, Web Performance, Portfolio"
+    />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="canonical" href="https://portofolio.farhanfadhila.web.id/" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Farhan Fadhila — Portfolio" />
+    <meta property="og:title" content="Farhan Fadhila — Full-Stack Web Developer" />
+    <meta
+      property="og:description"
+      content="I design and build fast, thoughtful interfaces for the web."
+    />
+    <meta property="og:url" content="https://portofolio.farhanfadhila.web.id/" />
+    <meta property="og:image" content="https://portofolio.farhanfadhila.web.id/og-image.jpg" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Farhan Fadhila — Full-Stack Web Developer" />
+    <meta
+      name="twitter:description"
+      content="I design and build fast, thoughtful interfaces for the web."
+    />
+    <meta name="twitter:image" content="https://portofolio.farhanfadhila.web.id/og-image.jpg" />
+
+    <title>Farhan Fadhila | Full-Stack Web Developer Pekanbaru</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Structured data: this portfolio practices the SEO it preaches -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Farhan Fadhila",
+        "jobTitle": "Full-Stack Web Developer",
+        "description": "I design and build fast, thoughtful interfaces for the web.",
+        "url": "https://portofolio.farhanfadhila.web.id/",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Pekanbaru",
+          "addressCountry": "ID"
+        },
+        "sameAs": [
+          "https://github.com/FARHANFADHILA"
+        ],
+        "knowsAbout": [
+          "React",
+          "TypeScript",
+          "Tailwind CSS",
+          "Design Systems",
+          "Web Performance",
+          "Accessibility",
+          "SEO"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>
