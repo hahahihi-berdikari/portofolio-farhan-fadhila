@@ -8,8 +8,7 @@ export default function Hero() {
       <WalkingFigure />
       <div className="relative mx-auto max-w-6xl px-6 py-24 text-center">
         <p
-          className="rise inline-flex items-center gap-2 rounded-full border border-hairline-silver bg-white px-2.5 py-1 text-[12px] font-semibold tracking-[-0.12px] text-ink"
-          style={{ animationDelay: "0ms" }}
+          className="inline-flex items-center gap-2 rounded-full border border-hairline-silver bg-white px-2.5 py-1 text-[12px] font-semibold tracking-[-0.12px] text-ink"
         >
           <span className="relative flex h-2 w-2">
             <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-black opacity-20" />
@@ -18,20 +17,17 @@ export default function Hero() {
           {t.hero.badge}
         </p>
         <h1
-          className="rise mx-auto mt-4 max-w-4xl font-sf-pro-display text-[44px] font-semibold leading-[1.04] tracking-[-0.02em] text-ink sm:text-[60px] lg:text-hero-display"
-          style={{ animationDelay: "190ms" }}
+          className="mx-auto mt-4 max-w-4xl font-sf-pro-display text-[44px] font-semibold leading-[1.04] tracking-[-0.02em] text-ink sm:text-[60px] lg:text-hero-display"
         >
           {t.hero.title}
         </h1>
         <p
-          className="rise mx-auto mt-6 max-w-2xl text-[19px] leading-[1.4] tracking-[0.012em] text-slate md:text-[21px]"
-          style={{ animationDelay: "300ms" }}
+          className="mx-auto mt-6 max-w-2xl text-[19px] leading-[1.4] tracking-[0.012em] text-slate md:text-[21px]"
         >
           {t.hero.subtitle}
         </p>
         <div
-          className="rise mt-8 flex flex-wrap items-center justify-center gap-x-8 gap-y-4"
-          style={{ animationDelay: "420ms" }}
+          className="mt-8 flex flex-wrap items-center justify-center gap-x-8 gap-y-4"
         >
           <a
             href="#contact"
