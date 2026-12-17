@@ -101,7 +101,7 @@ export default function PowerChapter() {
                   <p className="mt-1 text-[15px]">
                     <span className="text-accent">{e.company}</span>
                     {e.hasAi && (
-                      <span className="text-slate"> — {t.experience.withAi}</span>
+                      <span className="text-slate">- {t.experience.withAi}</span>
                     )}
                   </p>
                   {e.summary && (

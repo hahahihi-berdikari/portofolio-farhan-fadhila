@@ -81,7 +81,7 @@ const en = {
     copyEmail: "Copy email address",
   },
   footer: {
-    ps: "P.S. This site practices what it preaches — semantic HTML, structured data, meta tags, sitemap, and a 100-point Lighthouse target.",
+    ps: "P.S. This site practices what it preaches - semantic HTML, structured data, meta tags, sitemap, and a 100-point Lighthouse target.",
     runTest: "Run the test",
     rights: "All rights reserved.",
     backToTop: "Back to top",
@@ -107,7 +107,7 @@ const id: Translation = {
     badge: "Yuk, Rekrut Saya!",
     title: "Pengembang web full-stack.",
     subtitle:
-      "Saya merancang dan membangun pengalaman web yang cepat dan dirancang dengan matang — termasuk sistem kampus yang digunakan 1.250 mahasiswa dan dosen.",
+      "Saya merancang dan membangun pengalaman web yang cepat dan dirancang dengan matang - termasuk sistem kampus yang digunakan 1.250 mahasiswa dan dosen.",
     hireMe: "Pekerjakan Saya",
     downloadCv: "Unduh CV",
   },
@@ -135,7 +135,7 @@ const id: Translation = {
       },
       core: {
         title: "Kompetensi Inti",
-        description: "Cara saya bekerja — dari keputusan desain sistem hingga memimpin tim teknis.",
+        description: "Cara saya bekerja - dari keputusan desain sistem hingga memimpin tim teknis.",
       },
       languages: {
         title: "Bahasa",
@@ -171,7 +171,7 @@ const id: Translation = {
     copyEmail: "Salin alamat email",
   },
   footer: {
-    ps: "P.S. Situs ini membuktikan omongannya sendiri — HTML semantik, structured data, meta tag, sitemap, dan target Lighthouse 100 poin.",
+    ps: "P.S. Situs ini membuktikan omongannya sendiri - HTML semantik, structured data, meta tag, sitemap, dan target Lighthouse 100 poin.",
     runTest: "Jalankan tes",
     rights: "Seluruh hak cipta dilindungi.",
     backToTop: "Kembali ke atas",
